@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+logs/
+.env
+credentials.json
+token.json
+.vscode/
